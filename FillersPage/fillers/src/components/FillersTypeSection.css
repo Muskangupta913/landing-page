@@ -1,0 +1,98 @@
+/* Section */
+.fillers-section {
+  padding: 80px 20px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.fillers-title {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+  font-weight: 700;
+  color: #222;
+}
+
+.fillers-intro {
+  font-size: 1.05rem;
+  margin-bottom: 50px;
+  color: #555;
+  max-width: 850px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+/* Grid */
+.fillers-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  justify-content: center;
+}
+
+/* Card */
+.filler-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  text-align: left;
+}
+
+.filler-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* Image */
+.filler-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Content */
+.filler-content {
+  padding: 20px;
+}
+
+.filler-content h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.filler-content ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.filler-content li {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .fillers-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .fillers-container {
+    grid-template-columns: 1fr;
+  }
+
+  .fillers-title {
+    font-size: 1.7rem;
+  }
+
+  .fillers-intro {
+    font-size: 0.95rem;
+  }
+}

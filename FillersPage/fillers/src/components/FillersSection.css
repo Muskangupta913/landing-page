@@ -1,0 +1,2193 @@
+/* =========================
+   Body Contouring Treatments Section
+========================= */
+.bcs-wrapper {
+  background: linear-gradient(135deg, #f8fdfd, #ffffff);
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.bcs-container {
+  max-width: 1240px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 50px;
+}
+
+/* Left image */
+.bcs-image {
+  flex: 1;
+  text-align: center;
+}
+
+.bcs-image img {
+  max-width: 430px;
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  transition: transform 0.35s ease;
+}
+
+.bcs-image img:hover {
+  transform: scale(1.05);
+}
+
+/* Right text */
+.bcs-text {
+  flex: 1.2;
+}
+
+.bcs-title {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: #174840;
+  margin-bottom: 25px;
+  line-height: 1.3;
+  position: relative;
+}
+
+.bcs-title::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  margin-top: 12px;
+  border-radius: 2px;
+}
+
+.bcs-description {
+  font-size: 1.1rem;
+  text-align: left;
+  line-height: 1.9;
+  color: #444;
+  margin-bottom: 18px;
+}
+
+.bcs-description strong {
+  color: #008080;
+  font-weight: 600;
+}
+
+/* Call-to-action button */
+.book-appointment-btn {
+  background: #00a693;
+  color: #fff;
+  padding: 14px 32px;
+  font-size: 1.05rem;
+  border: none;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 18px rgba(0, 166, 147, 0.25);
+}
+
+.book-appointment-btn:hover {
+  background: #008f7a;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 143, 122, 0.35);
+}
+
+/* =========================
+   What is Body Contouring Section
+========================= */
+.body-contouring-section {
+  background: #f9fbfb;
+  padding: 90px 20px;
+}
+
+.body-contouring-container {
+  max-width: 1240px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 60px;
+}
+
+/* Left Content */
+.body-contouring-text {
+  flex: 1.2;
+}
+
+.body-contouring-text h2 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #174840;
+  margin-bottom: 25px;
+  position: relative;
+  line-height: 1.3;
+}
+
+.body-contouring-text h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  margin-top: 12px;
+  border-radius: 2px;
+}
+
+.body-contouring-text p {
+  font-size: 1.08rem;
+  text-align: left;
+  line-height: 1.9;
+  margin-bottom: 18px;
+  color: #444;
+}
+
+.body-contouring-text strong {
+  color: #008080;
+  font-weight: 600;
+}
+
+.body-contouring-text .highlight {
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: #00776b;
+}
+
+/* Right Image */
+.body-contouring-image {
+  flex: 1;
+  text-align: center;
+}
+
+.body-contouring-image img {
+  max-width: 420px;
+  width: 100%;
+  border-radius: 18px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.1);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.body-contouring-image img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   Benefits Section
+========================= */
+.benefits-section {
+  background: #ffffff;
+  padding: 90px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.benefits-container {
+  max-width: 1240px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  text-align: left;
+  gap: 60px;
+}
+
+/* Left Image */
+.benefits-image {
+  flex: 1;
+  text-align: center;
+}
+
+.benefits-image img {
+  max-width: 440px;
+  border-radius: 20px;
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.12);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.benefits-image img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.18);
+}
+
+/* Right Content */
+.benefits-content {
+  flex: 1.2;
+}
+
+.benefits-content h2 {
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: #174840;
+  margin-bottom: 25px;
+  position: relative;
+  line-height: 1.3;
+}
+
+.benefits-content h2::after {
+  content: "";
+  display: block;
+  width: 75px;
+  height: 4px;
+  margin-top: 14px;
+  border-radius: 3px;
+}
+
+.benefits-content p {
+  font-size: 1.08rem;
+  text-align: left;
+  line-height: 1.85;
+  margin-bottom: 18px;
+  color: #444;
+}
+
+.benefits-content strong {
+  color: #008080;
+  font-weight: 600;
+}
+
+/* Decorative subtle shapes (optional premium touch) */
+.benefits-section::before,
+.benefits-section::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(0, 166, 147, 0.08);
+  z-index: 0;
+}
+
+.benefits-section::before {
+  width: 180px;
+  height: 180px;
+  top: -60px;
+  left: -60px;
+}
+
+.benefits-section::after {
+  width: 220px;
+  height: 220px;
+  bottom: -80px;
+  right: -80px;
+}
+
+
+.process-section {
+  padding: 80px 20px;
+  background: #f9f9fb;
+  text-align: center;
+}
+
+.process-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #1a1a1a;
+}
+
+.process-subtitle {
+  font-size: 1rem;
+  color: #666;
+  max-width: 650px;
+  margin: 0 auto 60px;
+  line-height: 1.6;
+}
+
+/* Responsive Grid */
+.process-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+  justify-items: center;
+}
+
+/* Advanced Card */
+.process-card {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  text-align: center;
+  max-width: 320px;
+  transition: all 0.35s ease;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+.process-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Image on Top */
+.process-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.process-card:hover img {
+  transform: scale(1.08);
+}
+
+/* Content */
+.process-card h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 20px 15px 10px;
+  color: #222;
+}
+
+.process-card p {
+  font-size: 0.95rem;
+  color: #555;
+  margin: 0 15px 25px;
+  line-height: 1.6;
+}
+
+
+/* =========================
+   PMS Section
+========================= */
+.pms-wrapper {
+  background: #ffffff;
+  padding: 90px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  max-width: 1240px;
+  margin: auto;
+}
+
+.pms-left {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.pms-info-card {
+  background: #f9fbfb;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.pms-heading {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #174840;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.pms-heading::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin-top: 10px;
+  border-radius: 2px;
+}
+
+.pms-list {
+  list-style: none;
+  padding: 0;
+}
+
+.pms-list li {
+  font-size: 1.05rem;
+  text-align: left;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 12px;
+  position: relative;
+  padding-left: 20px;
+}
+
+.pms-list li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #00a693;
+  font-size: 1.2rem;
+}
+
+.pms-list strong {
+  color: #008080;
+  font-weight: 600;
+}
+
+.pms-list .highlight {
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: #00776b;
+}
+
+.pms-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.pms-contact-list {
+  background: #f9fbfb;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.pms-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.pms-icon {
+  color: #00a693;
+  font-size: 1.5rem;
+}
+
+.pms-contact-item h4 {
+  font-size: 1.2rem;
+  text-align: left;
+  font-weight: 600;
+  color: #174840;
+  margin-bottom: 5px;
+}
+
+.pms-contact-item p {
+  font-size: 1rem;
+  text-align: left;
+  color: #444;
+  margin: 0;
+}
+
+.pms-contact-item .highlight {
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: #00776b;
+}
+
+.pms-map {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   Before and After Section
+========================= */
+.ba-section {
+  background: #f9fbfb;
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.ba-title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #174840;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.ba-title::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  margin: 12px auto;
+  border-radius: 2px;
+}
+
+.ba-grid {
+  max-width: 1240px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.ba-slider-container {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.ba-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.ba-before-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+.ba-slider-handle {
+  position: absolute;
+  top: 0;
+  width: 4px;
+  height: 100%;
+  background: #00a693;
+  cursor: ew-resize;
+}
+
+.ba-handle-circle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 40px;
+  height: 40px;
+  background: #fff;
+  border: 2px solid #00a693;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.ba-arrow {
+  font-size: 1.2rem;
+  color: #00a693;
+}
+
+.ba-left-arrow {
+  margin-right: 5px;
+}
+
+.ba-right-arrow {
+  margin-left: 5px;
+}
+
+/* =========================
+   FAQ Section
+========================= */
+.faq-wrapper {
+  background: #ffffff;
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.faq-title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #174840;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.faq-title::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  margin: 12px auto;
+  border-radius: 2px;
+}
+
+.faq-list {
+  max-width: 800px;
+  margin: auto;
+}
+
+.faq-item {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.faq-question {
+  background: #f9fbfb;
+  padding: 20px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #174840;
+  border: none;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: background 0.3s ease;
+}
+
+.faq-question:hover {
+  background: #e6f7f5;
+}
+
+.faq-item.active .faq-question {
+  background: #00a693;
+  color: #fff;
+  border-radius: 10px 10px 0 0;
+}
+
+.faq-answer {
+  background: #f9fbfb;
+  padding: 0 20px;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.faq-answer p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #444;
+  padding: 20px 0;
+}
+
+/* =========================
+   Testimonials Section
+========================= */
+.testimonials-section {
+  background: #f9fbfb;
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.testimonials-title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #174840;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.testimonials-title::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  margin: 12px auto;
+  border-radius: 2px;
+}
+
+.testimonials-wrapper {
+  max-width: 1200px;
+  margin: auto;
+  position: relative;
+}
+
+.testimonial-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #00a693;
+  color: #fff;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 166, 147, 0.3);
+}
+
+.testimonial-arrow:hover {
+  background: #008f7a;
+  transform: translateY(-50%) scale(1.1);
+}
+
+.testimonial-arrow.left {
+  left: -30px;
+}
+
+.testimonial-arrow.right {
+  right: -30px;
+}
+
+.testimonials-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.testimonial-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.06);
+}
+
+.testimonial-stars {
+  margin-bottom: 10px;
+}
+
+.star {
+  color: #f4c430;
+  font-size: 1rem;
+}
+
+.testimonial-message {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.testimonial-name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #174840;
+  margin-bottom: 4px;
+}
+
+.testimonial-role {
+  font-size: 0.85rem;
+  color: #008080;
+}
+
+/* Responsive Adjustments for 1065px and below */
+@media(max-width: 1065px) {
+
+  /* Body Contouring Treatments Section */
+  .bcs-wrapper {
+    padding: 15px;
+  }
+
+  .bcs-container {
+    gap: 30px;
+  }
+
+  .bcs-image img {
+    max-width: 400px;
+  }
+
+  .bcs-title {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+  }
+
+  .bcs-title::after {
+    width: 60px;
+    margin-top: 10px;
+  }
+
+  .bcs-description {
+    font-size: 1rem;
+    line-height: 1.8;
+    margin-bottom: 15px;
+  }
+
+  .book-appointment-btn {
+    padding: 12px 28px;
+    font-size: 1rem;
+  }
+
+  /* What is Body Contouring Section */
+  .body-contouring-section {
+    padding: 60px 15px;
+  }
+
+  .body-contouring-container {
+    gap: 40px;
+  }
+
+  .body-contouring-text h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+
+  .body-contouring-text h2::after {
+    width: 60px;
+    margin-top: 10px;
+  }
+
+  .body-contouring-text p {
+    font-size: 1rem;
+    line-height: 1.8;
+    margin-bottom: 15px;
+  }
+
+  .body-contouring-image img {
+    max-width: 380px;
+  }
+
+  /* Benefits Section */
+  .benefits-section {
+    padding: 60px 15px;
+  }
+
+  .benefits-container {
+    gap: 40px;
+  }
+
+  .benefits-image img {
+    max-width: 500px;
+  }
+
+  .benefits-content h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+
+  .benefits-content h2::after {
+    width: 60px;
+    margin-top: 10px;
+  }
+
+  .benefits-content p {
+    font-size: 1rem;
+    line-height: 1.8;
+    margin-bottom: 15px;
+  }
+
+  .benefits-section::before {
+    width: 140px;
+    height: 140px;
+    top: -50px;
+    left: -50px;
+  }
+
+  .benefits-section::after {
+    width: 180px;
+    height: 180px;
+    bottom: -60px;
+    right: -60px;
+  }
+
+  /* Process Section */
+  .process-section {
+    padding: 60px 15px;
+  }
+
+  .process-header {
+    margin-bottom: 40px;
+  }
+
+  .process-header h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+  }
+
+  .process-header h2::after {
+    width: 60px;
+    margin-top: 10px;
+  }
+
+  .process-header p {
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  .process-timeline {
+    gap: 30px;
+  }
+
+  .process-card {
+    gap: 20px;
+  }
+
+  .step-badge {
+    width: 35px;
+    height: 35px;
+    font-size: 1rem;
+  }
+
+  .process-image img {
+    max-width: 200px;
+  }
+
+  .process-content h3 {
+    font-size: 1.6rem;
+    margin-bottom: 12px;
+  }
+
+  .process-content p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+  /* PMS Section */
+  .pms-wrapper {
+    padding: 60px 15px;
+    gap: 30px;
+  }
+
+  .pms-info-card {
+    padding: 25px;
+  }
+
+  .pms-heading {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+  }
+
+  .pms-heading::after {
+    width: 50px;
+    margin-top: 8px;
+  }
+
+  .pms-list li {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 10px;
+  }
+
+  .pms-contact-list {
+    padding: 25px;
+  }
+
+  .pms-contact-item {
+    gap: 12px;
+    margin-bottom: 15px;
+  }
+
+  .pms-icon {
+    font-size: 1.3rem;
+  }
+
+  .pms-contact-item h4 {
+    font-size: 1.1rem;
+  }
+
+  .pms-contact-item p {
+    font-size: 0.9rem;
+  }
+
+  .pms-map iframe {
+    height: 500px;
+  }
+
+  /* Before and After Section */
+  .ba-section {
+    padding: 60px 15px;
+  }
+
+  .ba-title {
+    font-size: 2rem;
+    margin-bottom: 30px;
+  }
+
+  .ba-title::after {
+    width: 60px;
+    margin-top: 10px;
+  }
+
+  .ba-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+
+  .ba-slider-container {
+    height: 250px;
+  }
+
+  .ba-handle-circle {
+    width: 35px;
+    height: 35px;
+  }
+
+  .ba-arrow {
+    font-size: 1rem;
+  }
+
+  /* FAQ Section */
+  .faq-wrapper {
+    padding: 60px 15px;
+  }
+
+  .faq-title {
+    font-size: 2rem;
+    margin-bottom: 30px;
+  }
+
+  .faq-title::after {
+    width: 60px;
+    margin-top: 10px;
+  }
+
+  .faq-question {
+    font-size: 1rem;
+    padding: 15px;
+  }
+
+  .faq-answer p {
+    font-size: 0.9rem;
+    padding: 15px 0;
+  }
+
+  /* Testimonials Section */
+  .testimonials-section {
+    padding: 60px 15px;
+  }
+
+  .testimonials-title {
+    font-size: 2rem;
+    margin-bottom: 30px;
+  }
+
+  .testimonials-title::after {
+    width: 60px;
+    margin-top: 10px;
+  }
+
+  .testimonials-container {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+  }
+
+  .testimonial-card {
+    padding: 15px;
+  }
+
+  .star {
+    font-size: 0.9rem;
+  }
+
+  .testimonial-message {
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+
+  .testimonial-name {
+    font-size: 0.9rem;
+  }
+
+  .testimonial-role {
+    font-size: 0.8rem;
+  }
+
+  .testimonial-arrow {
+    width: 35px;
+    height: 35px;
+    font-size: 1.3rem;
+  }
+
+  .testimonial-arrow.left {
+    left: -20px;
+  }
+
+  .testimonial-arrow.right {
+    right: -20px;
+  }
+}
+
+/* Responsive Adjustments for 880px and below */
+@media(max-width: 880px) {
+
+  /* Body Contouring Treatments Section */
+  .bcs-wrapper {
+    padding: 12px;
+  }
+
+  .bcs-container {
+    gap: 25px;
+  }
+
+  .bcs-image img {
+    max-width: 350px;
+  }
+
+  .bcs-title {
+    font-size: 2rem;
+  }
+
+  .bcs-description {
+    font-size: 0.95rem;
+  }
+
+  .book-appointment-btn {
+    padding: 10px 26px;
+    font-size: 0.95rem;
+  }
+
+  /* What is Body Contouring Section */
+  .body-contouring-section {
+    padding: 50px 12px;
+  }
+
+  .body-contouring-container {
+    gap: 35px;
+  }
+
+  .body-contouring-text h2 {
+    font-size: 1.9rem;
+  }
+
+  .body-contouring-image img {
+    max-width: 340px;
+  }
+
+  /* Benefits Section */
+  .benefits-section {
+    padding: 50px 12px;
+  }
+
+  .benefits-container {
+    gap: 35px;
+  }
+
+  .benefits-image img {
+    max-width: 450px;
+  }
+
+  .benefits-content h2 {
+    font-size: 1.9rem;
+  }
+
+  /* Process Section */
+  .process-section {
+    padding: 50px 12px;
+  }
+
+  .process-header {
+    margin-bottom: 35px;
+  }
+
+  .process-header h2 {
+    font-size: 1.9rem;
+  }
+
+  .process-timeline {
+    gap: 25px;
+  }
+
+  .process-card {
+    gap: 15px;
+  }
+
+  .step-badge {
+    width: 32px;
+    height: 32px;
+    font-size: 0.95rem;
+  }
+
+  .process-image img {
+    max-width: 180px;
+  }
+
+  .process-content h3 {
+    font-size: 1.5rem;
+  }
+
+  .process-content p {
+    font-size: 0.9rem;
+  }
+
+  /* PMS Section */
+  .pms-wrapper {
+    padding: 50px 12px;
+    gap: 25px;
+  }
+
+  .pms-info-card {
+    padding: 20px;
+  }
+
+  .pms-heading {
+    font-size: 1.7rem;
+  }
+
+  .pms-list li {
+    font-size: 0.9rem;
+  }
+
+  .pms-contact-list {
+    padding: 20px;
+  }
+
+  .pms-contact-item h4 {
+    font-size: 1.05rem;
+  }
+
+  .pms-contact-item p {
+    font-size: 0.85rem;
+  }
+
+  .pms-map iframe {
+    height: 450px;
+  }
+
+  /* Before and After Section */
+  .ba-section {
+    padding: 50px 12px;
+  }
+
+  .ba-title {
+    font-size: 1.9rem;
+  }
+
+  .ba-grid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+  }
+
+  .ba-slider-container {
+    height: 220px;
+  }
+
+  .ba-handle-circle {
+    width: 32px;
+    height: 32px;
+  }
+
+  .ba-arrow {
+    font-size: 0.95rem;
+  }
+
+  /* FAQ Section */
+  .faq-wrapper {
+    padding: 50px 12px;
+  }
+
+  .faq-title {
+    font-size: 1.9rem;
+  }
+
+  .faq-question {
+    font-size: 0.95rem;
+    padding: 12px;
+  }
+
+  .faq-answer p {
+    font-size: 0.85rem;
+    padding: 12px 0;
+  }
+
+  /* Testimonials Section */
+  .testimonials-section {
+    padding: 50px 12px;
+  }
+
+  .testimonials-title {
+    font-size: 1.9rem;
+  }
+
+  .testimonials-container {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+  }
+
+  .testimonial-card {
+    padding: 12px;
+  }
+
+  .star {
+    font-size: 0.85rem;
+  }
+
+  .testimonial-message {
+    font-size: 0.8rem;
+  }
+
+  .testimonial-name {
+    font-size: 0.85rem;
+  }
+
+  .testimonial-role {
+    font-size: 0.75rem;
+  }
+
+  .testimonial-arrow {
+    width: 32px;
+    height: 32px;
+    font-size: 1.2rem;
+  }
+
+  .testimonial-arrow.left {
+    left: -15px;
+  }
+
+  .testimonial-arrow.right {
+    right: -15px;
+  }
+}
+
+/* Responsive Adjustments for 800px and below */
+@media(max-width: 800px) {
+
+  /* Body Contouring Treatments Section */
+  .bcs-image img {
+    max-width: 300px;
+  }
+
+  .bcs-title {
+    font-size: 1.7rem;
+  }
+
+  .bcs-description {
+    font-size: 0.9rem;
+  }
+
+  .book-appointment-btn {
+    padding: 10px 20px;
+    font-size: 0.85rem;
+  }
+
+  /* What is Body Contouring Section */
+  .body-contouring-container {
+    gap: 25px;
+  }
+
+  .body-contouring-text h2 {
+    font-size: 1.7rem;
+  }
+
+  .body-contouring-text p {
+    font-size: 0.9rem;
+  }
+
+  .body-contouring-image img {
+    max-width: 320px;
+  }
+
+  /* Benefits Section */
+
+  .benefits-container {
+    gap: 25px;
+  }
+
+  .benefits-image img {
+    max-width: 350px;
+  }
+
+  .benefits-content h2 {
+    font-size: 1.7rem;
+  }
+
+  .benefits-content p {
+    font-size: 0.9rem;
+  }
+
+  h3 {
+    font-size: 0.9rem;
+  }
+
+  li {
+    font-size: 0.85rem;
+  }
+
+  /* Process Section */
+  .process-section {
+    padding: 60px 12px;
+  }
+
+  .process-header {
+    margin-bottom: 30px;
+  }
+
+  .process-header h2 {
+    font-size: 1.8rem;
+  }
+
+  .process-header p {
+    font-size: 0.95rem;
+  }
+
+  .process-timeline {
+    gap: 25px;
+  }
+
+  .process-card {
+    padding: 15px;
+  }
+
+  .process-image img {
+    max-width: 220px;
+  }
+
+  .step-badge {
+    width: 36px;
+    height: 36px;
+    font-size: 1rem;
+    margin: 15px 0;
+  }
+
+  .process-content h3 {
+    font-size: 1.5rem;
+  }
+
+  .process-content p {
+    font-size: 0.9rem;
+  }
+
+  .progress-line {
+    height: 25px;
+    bottom: -25px;
+  }
+
+  /* PMS Section */
+
+  .pms-info-card {
+    padding: 20px;
+  }
+
+  .pms-heading {
+    font-size: 1.3rem;
+  }
+
+  .pms-list li {
+    font-size: 0.9rem;
+  }
+
+  .pms-contact-list {
+    padding: 20px;
+  }
+
+  .pms-contact-item h4 {
+    font-size: 1rem;
+  }
+
+  .pms-contact-item p {
+    font-size: 0.8rem;
+  }
+
+  .pms-map iframe {
+    height: 680px;
+  }
+
+  /* Before and After Section */
+  .ba-section {
+    padding: 50px 12px;
+  }
+
+  .ba-title {
+    font-size: 1.7rem;
+  }
+
+  .ba-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .ba-slider-container {
+    height: 280px;
+  }
+
+  .ba-handle-circle {
+    width: 28px;
+    height: 28px;
+  }
+
+  .ba-arrow {
+    font-size: 0.85rem;
+  }
+
+  /* FAQ Section */
+
+  .faq-title {
+    font-size: 1.7rem;
+  }
+
+  .faq-question {
+    font-size: 0.95rem;
+  }
+
+  .faq-answer p {
+    font-size: 0.85rem;
+  }
+
+  /* Testimonials Section */
+  .testimonials-title {
+    font-size: 1.7rem;
+  }
+
+  .testimonials-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .testimonial-card {
+    padding: 10px;
+  }
+
+  .star {
+    font-size: 0.85rem;
+  }
+
+  .testimonial-message {
+    font-size: 0.7rem;
+  }
+
+  .testimonial-name {
+    font-size: 0.8rem;
+  }
+
+  .testimonial-role {
+    font-size: 0.75rem;
+  }
+
+  .testimonial-arrow {
+    width: 28px;
+    height: 28px;
+    font-size: 1.2rem;
+  }
+
+  .testimonial-arrow.left {
+    display: none;
+  }
+
+  .testimonial-arrow.right {
+    display: none;
+  }
+}
+
+/* Responsive Adjustments for 680px and below */
+@media (max-width: 680px) {
+
+  /* Body Contouring Treatments Section */
+  .bcs-image img {
+    max-width: 280px;
+  }
+
+  .bcs-title {
+    font-size: 1.6rem;
+  }
+
+  .bcs-description {
+    font-size: 0.85rem;
+  }
+
+  .book-appointment-btn {
+    padding: 9px 22px;
+    font-size: 0.85rem;
+  }
+
+  /* What is Body Contouring Section */
+  .body-contouring-text h2 {
+    font-size: 1.6rem;
+  }
+
+  .body-contouring-text p {
+    font-size: 0.85rem;
+  }
+
+  .body-contouring-image img {
+    max-width: 300px;
+  }
+
+  /* Benefits Section */
+  .benefits-image img {
+    max-width: 330px;
+  }
+
+  .benefits-content h2 {
+    font-size: 1.6rem;
+  }
+
+  .benefits-content p {
+    font-size: 0.85rem;
+  }
+
+  h3 {
+    font-size: 0.85rem;
+  }
+
+  li {
+    font-size: 0.8rem;
+  }
+
+  /* Process Section */
+  .process-header h2 {
+    font-size: 1.6rem;
+  }
+
+  .process-image img {
+    max-width: 150px;
+  }
+
+  .process-content h3 {
+    font-size: 1.3rem;
+  }
+
+  .process-content p {
+    font-size: 0.8rem;
+  }
+
+  /* PMS Section */
+  .pms-heading {
+    font-size: 1.25rem;
+  }
+
+  .pms-list li {
+    font-size: 0.85rem;
+  }
+
+  .pms-contact-item h4 {
+    font-size: 0.95rem;
+  }
+
+  .pms-contact-item p {
+    font-size: 0.75rem;
+  }
+
+  .pms-map iframe {
+    height: 700px;
+  }
+
+  /* Before and After Section */
+  .ba-section {
+    padding: 40px 10px;
+  }
+
+  .ba-title {
+    font-size: 1.6rem;
+  }
+
+  .ba-slider-container {
+    height: 280px;
+  }
+
+  /* FAQ Section */
+  .faq-title {
+    font-size: 1.6rem;
+  }
+
+  .faq-question {
+    font-size: 0.9rem;
+  }
+
+  .faq-answer p {
+    font-size: 0.8rem;
+  }
+
+  /* Testimonials Section */
+  .testimonials-title {
+    font-size: 1.6rem;
+  }
+
+  .testimonial-card {
+    padding: 8px;
+  }
+
+  .star {
+    font-size: 0.8rem;
+  }
+
+  .testimonial-message {
+    font-size: 0.65rem;
+  }
+
+  .testimonial-name {
+    font-size: 0.75rem;
+  }
+
+  .testimonial-role {
+    font-size: 0.7rem;
+  }
+
+  .testimonial-arrow {
+    width: 26px;
+    height: 26px;
+    font-size: 1.1rem;
+    display: block;
+  }
+
+  .testimonial-arrow.left {
+    left: -8px;
+  }
+
+  .testimonial-arrow.right {
+    right: -8px;
+  }
+}
+
+
+/* Responsive Adjustments for 600px and below */
+@media (max-width: 600px) {
+
+  /* Body Contouring Treatments Section */
+  .bcs-container {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+
+  .bcs-image {
+    order: 1;
+  }
+
+  .bcs-image img {
+    max-width: 250px;
+  }
+
+  .bcs-text {
+    order: 2;
+    text-align: center;
+  }
+
+  .bcs-title {
+    font-size: 1.5rem;
+  }
+
+  .bcs-description {
+    font-size: 0.85rem;
+    line-height: 1.6;
+  }
+
+  .book-appointment-btn {
+    padding: 8px 20px;
+    font-size: 0.8rem;
+  }
+
+  /* What is Body Contouring Section */
+  .body-contouring-container {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .body-contouring-image {
+    order: 1;
+  }
+
+  .body-contouring-image img {
+    max-width: 280px;
+  }
+
+  .body-contouring-text {
+    order: 2;
+    text-align: center;
+  }
+
+  .body-contouring-text h2 {
+    font-size: 1.5rem;
+  }
+
+  .body-contouring-text p {
+    font-size: 0.85rem;
+    line-height: 1.6;
+  }
+
+  /* Benefits Section */
+  .benefits-container {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .benefits-image {
+    order: 1;
+  }
+
+  .benefits-image img {
+    max-width: 300px;
+  }
+
+  .benefits-content {
+    order: 2;
+    text-align: center;
+  }
+
+  .benefits-content h2 {
+    font-size: 1.5rem;
+  }
+
+  .benefits-content p {
+    font-size: 0.85rem;
+    line-height: 1.6;
+  }
+
+  h3 {
+    font-size: 0.8rem;
+  }
+
+  li {
+    font-size: 0.8rem;
+    line-height: 1.5;
+    text-align: left;
+  }
+
+  /* Process Section */
+  .process-section {
+    padding: 40px 8px;
+  }
+
+  .process-header {
+    margin-bottom: 20px;
+  }
+
+  .process-header h2 {
+    font-size: 1.6rem;
+  }
+
+  .process-header p {
+    font-size: 0.85rem;
+    line-height: 1.6;
+  }
+
+  .process-timeline {
+    gap: 15px;
+  }
+
+  .process-card {
+    padding: 12px;
+  }
+
+  .process-image img {
+    max-width: 180px;
+  }
+
+  .step-badge {
+    width: 30px;
+    height: 30px;
+    font-size: 0.85rem;
+    margin: 10px 0;
+  }
+
+  .process-content h3 {
+    font-size: 1.3rem;
+  }
+
+  .process-content p {
+    font-size: 0.8rem;
+    line-height: 1.5;
+  }
+
+  .progress-line {
+    height: 15px;
+    bottom: -15px;
+  }
+
+  /* PMS Section */
+  .pms-wrapper {
+    padding: 30px 8px;
+    gap: 15px;
+  }
+
+  .pms-info-card {
+    padding: 15px;
+  }
+
+  .pms-heading {
+    font-size: 1.2rem;
+  }
+
+  .pms-list li {
+    font-size: 0.8rem;
+    line-height: 1.5;
+  }
+
+  .pms-contact-list {
+    padding: 15px;
+  }
+
+  .pms-contact-item {
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+
+  .pms-icon {
+    font-size: 1.1rem;
+  }
+
+  .pms-contact-item h4 {
+    font-size: 0.9rem;
+  }
+
+  .pms-contact-item p {
+    font-size: 0.75rem;
+  }
+
+  .pms-map iframe {
+    height: 610px;
+  }
+
+  /* Before and After Section */
+  .ba-section {
+    padding: 30px 8px;
+  }
+
+  .ba-title {
+    font-size: 1.5rem;
+  }
+
+  .ba-slider-container {
+    height: 280px;
+  }
+
+  .ba-handle-circle {
+    width: 26px;
+    height: 26px;
+  }
+
+  .ba-arrow {
+    font-size: 0.8rem;
+  }
+
+  /* FAQ Section */
+  .faq-wrapper {
+    padding: 30px 8px;
+  }
+
+  .faq-title {
+    font-size: 1.5rem;
+  }
+
+  .faq-question {
+    font-size: 0.85rem;
+    padding: 8px;
+  }
+
+  .faq-answer p {
+    font-size: 0.75rem;
+    padding: 8px 0;
+  }
+
+  /* Testimonials Section */
+  .testimonials-section {
+    padding: 30px 8px;
+  }
+
+  .testimonials-title {
+    font-size: 1.5rem;
+  }
+
+  .testimonial-card {
+    padding: 8px;
+  }
+
+  .star {
+    font-size: 0.75rem;
+  }
+
+  .testimonial-message {
+    font-size: 0.65rem;
+    line-height: 1.4;
+  }
+
+  .testimonial-name {
+    font-size: 0.7rem;
+  }
+
+  .testimonial-role {
+    font-size: 0.65rem;
+  }
+
+  .testimonial-arrow {
+    width: 24px;
+    height: 24px;
+    font-size: 1rem;
+  }
+}
+
+
+@media (max-width: 460px) {
+
+  /* PMS Section */
+  .pms-wrapper {
+    flex-direction: column;
+    /* stack items */
+    align-items: center;
+    width: 100%;
+    /* fit screen */
+    margin: 0 auto;
+    overflow-x: hidden;
+    /* prevent sideways scroll */
+    padding: 20px 10px;
+    /* balanced padding */
+    box-sizing: border-box;
+  }
+
+  .pms-info-card,
+  .pms-contact-list,
+  .pms-map {
+    width: 100%;
+    /* each block full width */
+    max-width: 100%;
+    /* no overflow */
+  }
+
+  .pms-map iframe {
+    width: 100%;
+    /* responsive */
+    max-width: 100%;
+    /* don’t exceed container */
+    height: 450px;
+    /* smaller for tiny screens */
+    display: block;
+  }
+}
+
+
+@media (max-width: 350px) {
+
+  /* General */
+  h1,
+  h2,
+  h3 {
+    font-size: 1rem;
+  }
+
+  p {
+    font-size: 0.7rem;
+    line-height: 1.4;
+  }
+
+  button,
+  .book-appointment-btn {
+    padding: 6px 14px;
+    font-size: 0.7rem;
+  }
+
+  /* Body Contouring Section */
+  .bcs-container {
+    gap: 10px;
+  }
+
+  .bcs-image img {
+    max-width: 180px;
+  }
+
+  .bcs-title {
+    font-size: 1.2rem;
+  }
+
+  .bcs-description {
+    font-size: 0.7rem;
+  }
+
+  /* What is Body Contouring Section */
+  .body-contouring-image img {
+    max-width: 200px;
+  }
+
+  .body-contouring-text h2 {
+    font-size: 1.2rem;
+  }
+
+  .body-contouring-text p {
+    font-size: 0.7rem;
+  }
+
+  /* Benefits Section */
+  .benefits-image img {
+    max-width: 200px;
+  }
+
+  .benefits-content h2 {
+    font-size: 1.2rem;
+  }
+
+  .benefits-content p {
+    font-size: 0.7rem;
+  }
+
+  li {
+    font-size: 0.7rem;
+  }
+
+  /* Process Section */
+  .process-section {
+    padding: 20px 6px;
+  }
+
+  .process-header h2 {
+    font-size: 1.2rem;
+  }
+
+  .process-header p {
+    font-size: 0.75rem;
+  }
+
+  .process-image img {
+    max-width: 150px;
+  }
+
+  .process-content h3 {
+    font-size: 1rem;
+  }
+
+  .process-content p {
+    font-size: 0.7rem;
+  }
+
+  .step-badge {
+    width: 22px;
+    height: 22px;
+    font-size: 0.6rem;
+  }
+
+  /* PMS Section */
+  .pms-wrapper {
+    padding: 20px 6px;
+    gap: 10px;
+  }
+
+  .pms-info-card,
+  .pms-contact-list,
+  .pms-map {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .pms-heading {
+    font-size: 1rem;
+  }
+
+  .pms-list li {
+    font-size: 0.7rem;
+  }
+
+  .pms-contact-item h4 {
+    font-size: 0.8rem;
+  }
+
+  .pms-contact-item p {
+    font-size: 0.65rem;
+  }
+
+  .pms-map iframe {
+    height: 350px;
+  }
+
+  /* Before and After Section */
+  .ba-title {
+    font-size: 1.2rem;
+  }
+
+  .ba-slider-container {
+    height: 200px;
+  }
+
+  .ba-handle-circle {
+    width: 22px;
+    height: 22px;
+  }
+
+  /* FAQ Section */
+  .faq-title {
+    font-size: 1.2rem;
+  }
+
+  .faq-question {
+    font-size: 0.75rem;
+    padding: 6px;
+  }
+
+  .faq-answer p {
+    font-size: 0.65rem;
+  }
+
+  /* Testimonials Section */
+  .testimonials-title {
+    font-size: 1.2rem;
+  }
+
+  .testimonial-message {
+    font-size: 0.6rem;
+  }
+
+  .testimonial-name {
+    font-size: 0.65rem;
+  }
+
+  .testimonial-role {
+    font-size: 0.6rem;
+  }
+}

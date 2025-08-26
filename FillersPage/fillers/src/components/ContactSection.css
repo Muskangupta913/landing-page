@@ -1,0 +1,197 @@
+.contact-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 2rem;
+  padding: 3rem;
+  background: linear-gradient(to right, #f5f5f5, #ffffff);
+}
+
+.contact-info {
+  flex: 1;
+  padding: 2rem;
+  background: no-repeat center center/cover;
+  border-radius: 12px;
+  text-align: left;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.contact-heading {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.contact-description {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.why-choose-us-img {
+  margin-top: 20px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+}
+
+.contact-form-wrapper {
+  flex: 1;
+  background: white;
+  text-align: left;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.form-heading {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form label {
+  font-weight: 500;
+  margin: 0.5rem 0 0.3rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #f9fbfc;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #ff7f50;
+  outline: none;
+  background: white;
+}
+
+.submit-btn {
+  margin-top: 1rem;
+  background: #174840;
+  color: white;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: #257266;
+}
+
+
+/* ========== Responsive Design ========== */
+
+/* Tablet (1024px and below) */
+@media (max-width: 1024px) {
+  .contact-section {
+    flex-direction: column;
+    padding: 2rem;
+    gap: 1.5rem;
+  }
+
+  .contact-info,
+  .contact-form-wrapper {
+    flex: 1 1 100%;
+    padding: 1.5rem;
+  }
+
+  .contact-heading {
+    font-size: 1.8rem;
+  }
+
+  .form-heading {
+    font-size: 1.3rem;
+  }
+}
+
+/* Mobile Landscape (768px and below) */
+@media (max-width: 768px) {
+  .contact-section {
+    padding: 1.5rem;
+  }
+
+  .contact-heading {
+    font-size: 1.6rem;
+  }
+
+  .contact-description {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .form-heading {
+    font-size: 1.2rem;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    padding: 0.7rem;
+    font-size: 0.95rem;
+  }
+
+  .submit-btn {
+    font-size: 0.95rem;
+    padding: 0.8rem;
+  }
+}
+
+/* Mobile Portrait (480px and below) */
+@media (max-width: 480px) {
+  .contact-section {
+    padding: 1rem;
+  }
+
+  .contact-info,
+  .contact-form-wrapper {
+    padding: 1rem;
+  }
+
+  .contact-heading {
+    font-size: 1.4rem;
+    text-align: center;
+  }
+
+  .contact-description {
+    font-size: 0.95rem;
+    text-align: center;
+  }
+
+  .why-choose-us-img {
+    margin: 15px auto 0;
+    width: 100%;
+  }
+
+  .form-heading {
+    font-size: 1.1rem;
+    text-align: center;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    padding: 0.6rem;
+    font-size: 0.9rem;
+  }
+
+  .submit-btn {
+    width: 100%;
+    padding: 0.75rem;
+    font-size: 0.9rem;
+  }
+}

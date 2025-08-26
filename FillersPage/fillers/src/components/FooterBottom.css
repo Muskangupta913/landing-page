@@ -1,0 +1,39 @@
+/* =========================
+   Footer Bottom Section
+========================= */
+.footer-bottom {
+  background: #f9fbfb; /* Light off-white to match main footer */
+  color: #174840; /* Deep green for text */
+  padding: 20px 20px;
+  text-align: center;
+}
+
+.footer-bottom-left {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-bottom-left p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #444; /* Dark gray for readability */
+  margin: 0;
+}
+
+/* Uncomment if footer-id is needed in the future */
+/* .footer-id {
+  font-size: 0.85rem;
+  color: #008080; 
+  margin-top: 8px;
+} */
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .footer-bottom {
+    padding: 15px 20px;
+  }
+
+  .footer-bottom-left p {
+    font-size: 0.85rem;
+  }
+}
